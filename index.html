@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juli Prado</title>
+    <!-- Iconos de redes sociales profesionales -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        
+        body {
+            background: linear-gradient(135deg, #b39ddb 0%, #e1f5fe 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px;
+            overflow: hidden;
+        }
+
+        /* Flechas neón que vibran y titilan apuntando a los 3 puntos de Instagram */
+        .indicador-flecha {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 32px;
+            color: #ff007f;
+            z-index: 9999;
+            text-shadow: 0 0 10px rgba(255, 0, 127, 0.6);
+            animation: vibrarYTitilar 0.35s infinite alternate;
+        }
+
+        @keyframes vibrarYTitilar {
+            0% { transform: translate(0, 0) scale(1); opacity: 0.3; }
+            50% { transform: translate(-3px, 3px) scale(1.15); }
+            100% { transform: translate(1px, -1px) scale(1); opacity: 1; }
+        }
+
+        .contenedor {
+            background: rgba(255, 255, 255, 0.65);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-radius: 24px;
+            padding: 35px 20px;
+            width: 100%;
+            max-width: 360px;
+            text-align: center;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+            margin-top: 65px;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+
+        .avatar-container {
+            position: relative;
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 18px;
+        }
+
+        .avatar {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #fff;
+            box-shadow: 0 0 20px rgba(255, 0, 127, 0.45);
+        }
+
+        h1 { font-size: 24px; color: #1a237e; margin-bottom: 5px; font-weight: 700; }
+        .location { font-size: 14px; color: #5c6bc0; margin-bottom: 25px; display: flex; align-items: center; justify-content: center; gap: 6px; font-weight: 500; }
+
+        .mensaje-bloque {
+            background: rgba(255, 255, 255, 0.92);
+            border-radius: 18px;
+            padding: 22px;
+            font-size: 15px;
+            line-height: 1.6;
+            color: #2c3e50;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+            border: 1px solid rgba(255, 0, 127, 0.15);
+        }
+
+        .mensaje-bloque strong { color: #ff007f; font-weight: 700; }
+
+        .redes-footer {
+            display: flex;
+            gap: 25px;
+            margin-bottom: 20px;
+            background: rgba(255, 255, 255, 0.4);
+            padding: 10px 25px;
+            border-radius: 30px;
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
+        }
+
+        .redes-footer a {
+            color: #5c6bc0;
+            font-size: 24px;
+            text-decoration: none;
+            transition: transform 0.2s, color 0.2s;
+        }
+        
+        .redes-footer a:hover { 
+            transform: scale(1.25); 
+            color: #ff007f; 
+        }
+    </style>
+
+    <script>
+        // SCRIPT DETECTOR: Redirección automática al Ranking Bio si abren fuera de Instagram
+        const isInstagram = navigator.userAgent.includes("Instagram") || navigator.userAgent.includes("FBAN") || navigator.userAgent.includes("FBAV");
+        if (!isInstagram) {
+            window.location.href = "https://ranking.bio/juliprado";
+        }
+    </script>
+</head>
+<body>
+
+    <!-- Flechas que titilan con energía hacia la esquina de los 3 puntos -->
+    <div class="indicador-flecha">↗️↗️</div>
+
+    <div class="contenedor">
+        <div class="avatar-container">
+            <!-- Tu imagen de perfil cargada de forma ultra rápida -->
+            <img class="avatar" src="https://images2.imgbox.com/00/c7/O7qDmdE7_o.png" alt="Juli Prado">
+        </div>
+        
+        <h1>Juli Prado <span style="color: #2196f3; font-size: 18px;"><i class="fa-solid fa-link"></i></span></h1>
+        <div class="location">🇦🇷 Argentina</div>
+
+        <div class="mensaje-bloque">
+            🤩 <strong>¡Hola! Si quieres conocerme un poco más o de una forma más privada...</strong>
+            <br><br>
+            Por favor, <strong>toque los tres puntitos de arriba a la derecha</strong> y luego selecciona <strong>"Abrir en el navegador"</strong> para llevarte a mis botones de contacto y hablar conmigo. 💖
+        </div>
+    </div>
+
+    <!-- Iconos reales de tus redes sociales que SÍ funcionan perfectamente abajo -->
+    <div class="redes-footer">
+        <a href="https://x.com/juliprado03?s=11" target="_blank"><i class="fab fa-x-twitter"></i></a>
+        <a href="https://www.tiktok.com/@juli.prado03" target="_blank"><i class="fab fa-tiktok"></i></a>
+        <a href="https://www.instagram.com/julietaprado.ok" target="_blank"><i class="fab fa-instagram"></i></a>
+    </div>
+
+</body>
+</html>
